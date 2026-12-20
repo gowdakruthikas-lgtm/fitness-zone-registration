@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url("https://www.lmfgym.com/assets/hero-gym-CdXpegqW.jpg") center/cover fixed;
+    color: white;
+    padding: 30px;
+}
+
+.container {
+    max-width: 550px;
+    margin: 20px auto;
+    background: #ffffff;
+    color: #222;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #e60000;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #e60000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b30000;
+}
+
+.success {
+    background: #f2fff2;
+    border: 2px solid green;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 2;
+}
